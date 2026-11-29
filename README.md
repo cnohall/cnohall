@@ -1,54 +1,33 @@
-<h1 align="center">Hi 👋, I'm Christopher</h1>
-<h3 align="center">Web Team Lead | Senior Software Engineer</h3>
+### Hi, I'm Chris 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cnohall&label=Profile%20views&color=0e75b6&style=flat" alt="cnohall" />
-</p>
+I lead the web team at [Blockonomics](https://www.blockonomics.co/), building **payment infrastructure** that confirms thousands of payments a day while the money goes straight to accounts merchants control. Then I ship my own products on top of it.
 
----
-
-### 🔭 Currently Shipping
-* **Web Team Lead** at [Blockonomics](https://www.blockonomics.co/) – Leading frontend architecture and crypto-payment solutions.
-* **[PolarisAudit](https://polarisaudit.com)** – Building specialized auditing tools for professional workflows.
-* **[PropSync](https://nohall.dev/propsync)** – Commercial real estate data automation via Chrome Extension.
-* **[VinylSync](https://nohall.dev/vinylsync)** – Inventory management for Discogs power-sellers.
-
-### 🌱 Professional Focus
-* **Learning:** Advanced patterns in **Next.js** and **Tailwind CSS** for rapid SaaS development.
-* **Core Expertise:** **React architecture**, **TypeScript**, and full-stack system design.
-* **Full-Stack Background:** Experience scaling applications with **PHP**, **Node.js**, and **Python**.
-* **Location:** 🇸🇪 Swedish expat living in 🇰🇷 **South Korea**.
-
-### 📫 Let's Connect
-<p align="left">
-  <a href="mailto:chris@nohall.dev"><img src="https://img.shields.io/badge/Email-chris%40nohall.dev-blue?style=flat&logo=gmail" alt="Email" /></a>
-  <a href="https://linkedin.com/in/christopher-nohall" target="blank"><img src="https://img.shields.io/badge/LinkedIn-Christopher--Nohall-0077B5?style=flat&logo=linkedin" alt="LinkedIn" /></a>
-</p>
+🇸🇪 Swedish, based in 🇰🇷 South Korea · [nohall.dev](https://nohall.dev) · [/now](https://nohall.dev/now)
 
 ---
 
-### 🛠 Tech Stack
+#### 🧱 Payments infrastructure
 
-| Category | Tools & Languages |
-| :--- | :--- |
-| **Frontend** | React, TypeScript, Next.js, Tailwind CSS, Bootstrap |
-| **Backend** | PHP (Symfony), Node.js, Python, Express |
-| **Database** | MySQL, MongoDB, Firebase |
-| **Ops/Tools** | Git, Docker, Nginx, Linux, Postman |
+- **[Blockonomics API docs](https://developers.blockonomics.co/docs)**: rebuilt from scratch (Next.js, MDX, OpenAPI). Per-endpoint indexed pages, runnable examples, live request proxy, and `llms.txt` output so agents can read the whole API in one fetch.
+- **[Chui Wallet](https://github.com/chuibot/chuiwallet)**: open-source non-custodial Bitcoin wallet for merchants, shipped as a Chrome extension. In-page xPub connect, 500-address gap limit by default.
 
----
+#### 🚀 Products I ship
 
-### 🛠 Tech Stack
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,bootstrap,nodejs,php,symfony,py,mysql,mongodb,firebase,docker,nginx,linux,postman" />
-  </a>
-</p>
+- **[Inkwharf](https://www.inkwharf.com)** *(building now)*: hosted storefronts for indie EPUB authors. Authors connect their own Stripe and Bitcoin accounts, so money never routes through the platform.
+- **[GemReader](https://www.gemreader.com)**: study reader for Android, iPhone and iPad. Highlight as you read, review highlights as flashcards. AES-256 encrypted, offline-first.
+- **[IdeaRoast](https://www.idearoast.dev)**: brutally honest startup idea validator. $1, no account. The API is machine-payable over **HTTP 402**.
+- **[PolarisAudit](https://polarisaudit.com)**: catches tracking tags that fire before consent. Headless browser plus request interception. Engine ships as an OSS CLI on [PyPI](https://pypi.org/project/polaris-audit/).
+- **[EmptyInbox](https://emptyinbox.me)**: disposable inboxes for AI agents and test suites, over REST or MCP.
 
 ---
 
-### 📊 GitHub Insights
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cnohall&theme=tokyonight&hide_border=true" alt="Christopher's Streak" />
-</p>
+#### 🛠 Stack
+
+- **Frontend:** React · Next.js · TypeScript · Tailwind CSS · React Native
+- **Backend:** Node.js · Python · Django · PHP · Laravel · PostgreSQL
+- **Payments:** Stripe · SCA / 3-D Secure · Bitcoin · Passkeys · Encryption
+- **Ops:** Docker · GitHub Actions · Cypress · Vercel
+
+---
+
+📫 [chris@nohall.dev](mailto:chris@nohall.dev) · [LinkedIn](https://www.linkedin.com/in/christopher-nohall/) · Open to senior and lead roles or contracts in payments, infrastructure and developer experience.
